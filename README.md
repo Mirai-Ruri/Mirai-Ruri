@@ -139,7 +139,7 @@ I have also received recommendation letters recognizing my technical abilities a
 I'm always happy to connect with fellow developers, learners, and people interested in technology education.
 
 - GitHub: https://github.com/Mirai-Ruri
-- Portfolio: Coming Soon
+- Portfolio: https://portfolio-2026-chi-henna.vercel.app
 - Email: mruri1346@gmail.com
 - Telegram: @MiraiRuri
 
