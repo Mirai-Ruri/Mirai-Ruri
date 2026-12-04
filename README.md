@@ -16,6 +16,7 @@ I also enjoy sharing what I learn. I've taught Website Fundamentals to five stud
 
 - 🎓 Second-year Computer Science undergraduate at the University of Yangon
 - 🏢 Currently undertaking a two-month internship at Page Myanmar Web Engineering
+- 🧑‍🏫 Volunteered as a Kindergarten teacher at a public high school for a month
 - 💻 Started programming with C++ in 2020
 - 🌱 Interested in Software Engineering and Full-Stack Development
 - 📚 Passionate about teaching coding and making technology accessible to beginners
